@@ -1,0 +1,12 @@
+{
+  "dataset": "GTSRB (German Traffic Sign Recognition Benchmark)",
+  "source_copy": "huggingface.co/datasets/tanganke/gtsrb (split train)",
+  "n_images": 26640,
+  "n_train": 22770,
+  "n_val": 3870,
+  "n_classes": 43,
+  "split": "khối 30 ảnh, phân tầng theo lớp, seed 2026",
+  "feature_dim": 1812,
+  "sha256_labels": "7aab7edb8293a4167bcb2be56219f44f307cfc0cbd4ec1422f8d9a29ef40d461",
+  "sha256_is_val": "67de2980df54db92f4936e5e92d48a9856b14823592f85bb532298103dec9afa"
+}

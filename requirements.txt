@@ -1,0 +1,11 @@
+# Cài đặt: pip install -r requirements.txt
+# macOS / Windows: lệnh trên là đủ (torch bản CPU).
+# Linux: để tải bản CPU nhẹ, chạy trước:  pip install torch --index-url https://download.pytorch.org/whl/cpu
+numpy>=1.26
+torch>=2.6
+scikit-image>=0.22
+matplotlib>=3.8
+pandas>=2.0
+pyarrow>=14
+pillow>=10
+jupyterlab>=4.0
